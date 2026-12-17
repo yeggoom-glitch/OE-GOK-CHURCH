@@ -1,0 +1,10 @@
+{
+  "name": "Remix GraceVoice",
+  "description": "영어권 선교사·목회자·단기선교 성도·청년을 위한 복음 전도 시뮬레이션, 상황별 Q\u0026A 라이브러리, 5대 사역 영역 영어 훈련 및 음성 녹음 AI 교정 앱",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
